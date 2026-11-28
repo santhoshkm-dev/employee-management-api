@@ -127,4 +127,4 @@ Through this project, I learned:
 
 Santhosh KM
 
-BCA Student | Aspiring Backend Developer | Python & Cloud Enthusiast
+BCA Student | Aspiring Backend Developer | AI & Data Science Learner
